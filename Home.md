@@ -1,5 +1,5 @@
 # Welcome to the ourproject wiki!
-Здесь пишем описание проекта...
+## Описание проекта
 
 ## Участники
 [Вертаева Виктория](https://github.com/1maxi1/ourproject/wiki/Вертаева-Виктория)\
@@ -9,9 +9,10 @@
 
 ## План работы
 ### Неделя 1
-projects's wiki
+Wiki
 ### Неделя 2
 UseCase диаграмма
+### Неделя 3
 
 ## Что выполнено
-project's wiki
+Wiki
