@@ -21,9 +21,9 @@ ourproject
 ### Неделя 1
 Wiki
 ### Неделя 2
-UseCase diagram
+UseCase diagram, Structure of repository
 ### Неделя 3
-Structure of repository
+че-то там с сервером
 
 ## Что выполнено
 Wiki\
