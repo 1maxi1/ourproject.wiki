@@ -27,4 +27,5 @@ UseCase diagram, Structure of repository
 
 ## Что выполнено
 Wiki\
-[Structure of repository](https://github.com/1maxi1/ourproject/wiki/Structure-of-repository)
+[Structure of repository](https://github.com/1maxi1/ourproject/wiki/Structure-of-repository)\
+[UseCase diagram](https://github.com/1maxi1/ourproject/wiki/UseCase-diagram)
