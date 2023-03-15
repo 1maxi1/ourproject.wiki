@@ -23,7 +23,7 @@ Wiki
 ### Неделя 2
 UseCase diagram
 ### Неделя 3
-
+Structure of repository
 
 ## Что выполнено
 Wiki\
