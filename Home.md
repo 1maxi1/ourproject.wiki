@@ -15,7 +15,7 @@ ourproject
 [Вертаева Виктория](https://github.com/1maxi1/ourproject/wiki/Вертаева-Виктория)\
 [Устинов Данила](https://github.com/1maxi1/ourproject/wiki/Устинов-Данила)\
 [Чесноков Егор](https://github.com/1maxi1/ourproject/wiki/Чесноков-Егор)\
-[Шампаров Максим](https://github.com/1maxi1/ourproject/wiki/Шампаров-Максим)
+[Шампаров Максим](https://github.com/1maxi1/ourproject/wiki/Шампаров-Максим) - тимлид
 
 ## План работы
 ### Неделя 1
