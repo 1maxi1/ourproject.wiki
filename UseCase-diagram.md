@@ -1,1 +1,1 @@
-<img width="686" alt="Снимок экрана 2023-03-15 в 20 33 19" src="https://user-images.githubusercontent.com/113758923/225394386-70b8aa1d-e50c-4beb-80aa-ef7ab2e6729a.png">
+<img width="766" alt="Снимок экрана 2023-03-22 в 10 53 40" src="https://user-images.githubusercontent.com/113758923/226835935-9d08f57a-5ab9-4b53-b76c-29449ad989c9.png">
