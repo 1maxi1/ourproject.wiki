@@ -32,6 +32,6 @@ Wiki + структура git, описание + UseCase
 Неделя 2\
 Неделя 4\
 
-Ссылки:
+Ссылки:\
 [Structure of repository](https://github.com/1maxi1/ourproject/wiki/Structure-of-repository)\
 [UseCase diagram](https://github.com/1maxi1/ourproject/wiki/UseCase-diagram)
