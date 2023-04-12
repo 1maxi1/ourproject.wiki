@@ -19,13 +19,19 @@ ourproject
 
 ## План работы
 ### Неделя 1
-Wiki
+Wiki + структура git, описание + UseCase
 ### Неделя 2
-UseCase diagram, Structure of repository
-### Неделя 3
-че-то там с сервером
+Сервер, несколько клиентов + parse
+### Неделя 4
+Сервер БД в Singleton (pattern)
+### Неделя 5 (NEXT)
+Подключение БД и работоспособный сервер + Docker
 
 ## Что выполнено
-Wiki\
+Неделя 1
+Неделя 2
+Неделя 4
+
+Ссылки:
 [Structure of repository](https://github.com/1maxi1/ourproject/wiki/Structure-of-repository)\
 [UseCase diagram](https://github.com/1maxi1/ourproject/wiki/UseCase-diagram)
