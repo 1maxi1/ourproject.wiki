@@ -28,9 +28,9 @@ Wiki + структура git, описание + UseCase
 Подключение БД и работоспособный сервер + Docker
 
 ## Что выполнено
-Неделя 1
-Неделя 2
-Неделя 4
+Неделя 1\
+Неделя 2\
+Неделя 4\
 
 Ссылки:
 [Structure of repository](https://github.com/1maxi1/ourproject/wiki/Structure-of-repository)\
