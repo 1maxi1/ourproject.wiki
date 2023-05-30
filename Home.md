@@ -18,19 +18,22 @@ ourproject
 [Шампаров Максим](https://github.com/1maxi1/ourproject/wiki/Шампаров-Максим) - тимлид
 
 ## План работы
-### Неделя 1
+### 1
 Wiki + структура git, описание + UseCase
-### Неделя 2
+### 2
 Сервер, несколько клиентов + parse
-### Неделя 4
+### 3
 Сервер БД в Singleton (pattern)
-### Неделя 5 (NEXT)
+### 4
 Подключение БД и работоспособный сервер + Docker
+### 5
+Сервер + Клиент. Задачи
 
 ## Что выполнено
-Неделя 1\
-Неделя 2\
-Неделя 4
+1\
+2\
+3\
+4
 
 Ссылки:\
 [Structure of repository](https://github.com/1maxi1/ourproject/wiki/Structure-of-repository)\
