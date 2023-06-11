@@ -57,10 +57,6 @@ doxygen
 ### Неделя 13 (14.06)
 механизм ролей (студент + преподаватель)
 
-## Остаток
-Неделя 9 - doxygen \
-Неделя 13 - ...
-
 Ссылки:\
 [Structure of repository](https://github.com/1maxi1/ourproject/wiki/Structure-of-repository)\
 [UseCase diagram](https://github.com/1maxi1/ourproject/wiki/UseCase-diagram)
