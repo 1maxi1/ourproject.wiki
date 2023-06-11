@@ -1,1 +1,1 @@
-![структура репа](https://user-images.githubusercontent.com/115219504/225275154-68796d44-c5e0-435f-b449-feab76aec904.png)
+![Structure_Of_Git](https://github.com/1maxi1/ourproject/assets/74895469/2cefad42-fd53-4f55-a4ea-c876cc3c91d5)
